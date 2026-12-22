@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>NoAds</title>
+<body style="font: 20px -apple-system, sans-serif; text-align: center; padding-top: 30vh">
+<a id="install"></a>
+<script>
+const app = location.search.slice(1);
+if (/^\w+$/.test(app)) {
+  install.textContent = `Install ${app}`;
+  install.href = `itms-services://?action=download-manifest&url=https://github.com/lsx285/NoAds-Install/releases/download/Signed/${app}.plist`;
+  location.href = install.href;
+}
+</script>
+</body>
+</html>
